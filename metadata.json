@@ -1,0 +1,6 @@
+{
+  "name": "Port Waikato Community Directory",
+  "description": "Clean local directory and community hub for Port Waikato, featuring local businesses, food, trades, camp ground, Pee Dub merch, and master live beach/river media streams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
